@@ -1,0 +1,2 @@
+worker: python moderator.py
+web: python -m http.server $PORT
